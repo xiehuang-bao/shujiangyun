@@ -1,7 +1,7 @@
 <template>
     <div class="header">
         <div class="nav">
-            <!-- Logo区域 -->
+            <!-- Logo -->
             <div class="logo">
                 <img src="../assets/img/logo@2x.png" alt="数匠云" class="logo-img" />
             </div>
